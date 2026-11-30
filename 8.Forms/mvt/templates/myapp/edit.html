@@ -1,0 +1,38 @@
+{%extends 'myapp/base.html'%}
+{%load widget_tweaks%}
+{%block body_block%}
+
+<div class="container mt-5">
+    
+
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <div class="card">
+                
+                <div class="card-header bg-success text-center text-white">
+                    <p class="h1">Edit Employee</p>
+                </div>
+                <div class="card-body">
+                    <form action="" method="POST">
+                        {%csrf_token%}
+                        <div class="mb-3">
+                            {%render_field form.EmployeeId class="form-control" placeholder="EmployeeId" %}
+                        </div>
+                         <div class="mb-3">
+                            {%render_field form.EmployeeName class="form-control" placeholder="EmployeeName" %}
+                        </div>
+                         <div class="mb-3">
+                            {%render_field form.EmployeeSalary class="form-control" placeholder="EmployeeSalary" %}
+                        </div>
+                        <div class="mb-3">
+                            <button class="btn btn-md btn-success">Create</button>
+                            <a href="/employees" class="btn btn-warning btn-md float-end">Back</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{%endblock%}
