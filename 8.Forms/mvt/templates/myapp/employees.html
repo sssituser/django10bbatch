@@ -1,10 +1,10 @@
 {%extends 'myapp/base.html'%}
 {%block body_block%}
 
-<div class="container">
-    <p class="h1 text-center text-primary">Employees Page</p>
+<div class="container  mt-5">
+    
     {%if emps%}
-        <table class="table table-bordered table-striped text-center">
+        <table class="table table-bordered table-striped text-center shadow-lg">
             <thead>
                 <tr>
                     <th class="bg-primary text-white">Employee Id</th>
@@ -27,7 +27,7 @@
                             <a href="/edit/{{emp.EmployeeId}}/">
                                 <i class="bi bi-pen text-warning fs-2"></i>
                             </a>
-                            <a href="/details/{{emp.EmployeeId}}/">
+                            <a href="/delete/{{emp.EmployeeId}}/">
                                 <i class="bi bi-trash text-danger fs-2"></i>
                             </a>
                         </td>

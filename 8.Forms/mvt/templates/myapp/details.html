@@ -2,7 +2,33 @@
 {%block body_block%}
 
 <div class="container">
-    <p class="h1 text-center text-primary">Detais Page</p>
+    
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+                <div class="card mt-5 shadow-lg animate__animated animate__tada">
+                    <div class="card-header bg-info text-center text-white">
+                        <h3>Employee Details</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-group">
+
+                            <li class="list-group-item">
+                                <h4>Employee ID : {{emp.EmployeeId}}</h4>
+                            </li>
+                             <li class="list-group-item">
+                                <h4>Employee Name : {{emp.EmployeeName}}</h4>
+                            </li>
+                            <li class="list-group-item">
+                                <h4>Employee Salary : {{emp.EmployeeSalary}}</h4>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-footer text-center">
+                        <a href="/employees" class="btn btn-warning btn-md w-50">Back</a>
+                    </div>
+                </div>
+        </div>
+    </div>
 </div>
 
 {%endblock%}

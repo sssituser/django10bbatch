@@ -28,7 +28,7 @@ def edit(request,id):
         form = EmployeeForm(request.POST,instance=emp)
         form.save()
         return redirect('/employees')
-    return render(request,'myapp/edit.html',{'form':form})
+    return render(request,'myapp/register.html',{'form':form})
 
 def delete(request,id):
     emp = get_object_or_404(Employee,EmployeeId=id)
