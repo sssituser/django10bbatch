@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+{%load static%}
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+   
+</head>
+<body>
+    <h1 style="text-align: center;">Customers Infomration</h1>
+    <div style="text-align: center;">
+        <img src="{%static 'images/img-1.jpg'%}" height="300px" width="300px" alt="">
+    </div>
+    <a href="/register">Create</a>
+   <div style="text-align: center;">
+        {%if customers%}
+            <h1>Customers Found</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer Id</th>
+                        <th>Customer Name</th>
+                        <th>Customer Contact</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {%for cust in customers%}
+                        <tr>
+                            <td>{{cust.CustomerId}}</td>
+                            <td>{{cust.CustomerName}}</td>
+                            <td>{{cust.CustomerContact}}</td>
+                        </tr>
+                    {%endfor%}
+                </tbody>
+
+            </table>
+        {%else%}
+            <h1>Customers not Found</h1>
+        {%endif%}
+   </div>
+</body>
+</html>
