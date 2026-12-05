@@ -1,0 +1,34 @@
+{%extends 'myapp/base.html'%}
+{%load widget_tweaks%}
+{%block body_block%}
+<div class="row justify-content-center">
+            <div class="col-md-3">
+                <div class="card mt-5 shadow-lg animate__animated animate__rollIn">
+                    <div class="card-header text-center bg-primary text-white text-center">
+                        <h3>Create Employee</h3>
+                    </div>
+                    <div class="card-body">
+                        <form action="" method="post">
+                            {%csrf_token%}
+                            <div class="mb-3">
+                                <label for="" class="form-label">Employee Id</label>
+                               {%render_field form.EmployeeId class='form-control' min='111' max='1000'  %}
+                            </div>
+                            <div class="mb-3">
+                                <label for="" class="form-label">Employee Name</label>
+                               {%render_field form.EmployeeName class='form-control'%}
+                            </div>
+                            <div class="mb-3">
+                                <label for="" class="form-label">Employee Salary</label>
+                               {%render_field form.EmployeeSalary class='form-control'%}
+                            </div>
+                            <div class="mb-3">
+                                <button class="btn btn-success btn-md w-100 mb-2">Create</button>
+                                <a href="/" class="btn btn-warning btn-md w-100">Back</a>
+                            </div>
+                        </form>                        
+                    </div>
+                </div>
+            </div>
+        </div>
+{%endblock%}
