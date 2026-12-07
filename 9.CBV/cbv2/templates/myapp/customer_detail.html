@@ -16,11 +16,41 @@
 </head>
 <body>
    <div class="container mt-5 text-center">
-   
-           
-            {{customer}}
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card  animate__animated animate__backInDown">
+                <div class="card-header bg-primary text-center text-white">
+                    <p class="display-4">Customer Details</p>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <p class="display-6">Customer ID : 
+                                <span class="h3">{{cust.CustomerId}}</span>
+                            </p>
+                        </li>
+                        <li class="list-group-item">
+                            <p class="display-6">Customer Name : 
+                                <span class="h3">{{cust.CustomerName}}</span>
+                            </p>
+                        </li>
+                        <li class="list-group-item">
+                            <p class="display-6">Customer Contact : 
+                                <span class="h3">{{cust.CustomerContact}}</span>
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <a href="/" class="btn btn-warning btn-md w-100">Back</a>
+                </div>
+            </div>
+        </div>
+    </div>
+                       
             
-            <a href="/" class="btn btn-warning btn-md">Back</a>
+
+          
    
    </div> 
 </body>

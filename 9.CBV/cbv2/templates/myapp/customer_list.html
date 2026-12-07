@@ -26,35 +26,32 @@
                 </div>
                 
 
-                {%if customer_list%}
+                {%if custs%}
                 <div class="container">
-                   
 
-
-
-                    <table class="table table-bordered table-striped text-center animate__animated animate__zoomIn">
+                    <table class="table table-bordered table-striped text-center animate__animated animate__zoomIn shadow-lg">
                         <thead>
                             <tr>
-                                <th>Customer ID</th>
-                                <th>Customer Name</th>
-                                <th>Customer Contact</th>
-                                <th>Actions</th>
+                                <th  class="bg-primary text-white">Customer ID</th>
+                                <th  class="bg-primary text-white">Customer Name</th>
+                                <th  class="bg-primary text-white">Customer Contact</th>
+                                <th  class="bg-primary text-white">Actions</th>
                             </tr>
                         </thead>
                         <tbody>
-                            {%for cust in customer_list%}
+                            {%for cust in custs%}
                                 <tr>
                                     <td>{{cust.CustomerId}}</td>
                                     <td>{{cust.CustomerName}}</td>
                                     <td>{{cust.CustomerContact}}</td>
                                     <td>
-                                        <a href="/detail/{{cust.CustomerId}}/">
+                                        <a href="/detail/{{cust.CustomerId}}/" style="text-decoration:none;">
                                             <i class="fa fa-eye fa-2x text-success"></i>
                                         </a>
-                                        <a href="/edit/{{cust.CustomerId}}/">
+                                        <a href="/edit/{{cust.CustomerId}}/" style="text-decoration:none;">
                                             <i class="fa fa-pencil fa-2x text-primary"></i>
                                         </a>
-                                        <a href="/delete/{{cust.CustomerId}}/">
+                                        <a href="/delete/{{cust.CustomerId}}/" style='text-decoration: none;'>
                                             <i class="fa fa-trash-alt fa-2x text-danger"></i>
                                         </a>
                                     </td>

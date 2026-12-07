@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+{%load widget_tweaks%}
 <html lang='en'>
 <head>
     <meta charset='utf-8'>
@@ -16,12 +17,33 @@
 </head>
 <body>
    <div class="container mt-5 text-center">
-    <form action="" method="POST">
-            {%csrf_token%}
-            {{form.as_p}}
-            <button class="btn btn-primary btn-md">Create/Edit</button>
-            <a href="/" class="btn btn-warning btn-md">Back</a>
-    </form>
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card animate__animated animate__backInLeft shadow-lg">
+                <div class="card-header bg-primary text-white text-center">
+                    <p class="display-5">Create Customer</p>
+                </div>
+                <div class="card-body">
+                    <form action="" method="POST">
+                        {%csrf_token%}
+                        <div class="mb-3">
+                            {% render_field form.CustomerId class="form-control" placeholder="Customer ID"  %}
+                        </div>
+                        <div class="mb-3">
+                            {% render_field form.CustomerName class="form-control" placeholder="Customer  Name"  %}
+                        </div>
+                        <div class="mb-3">
+                            {% render_field form.CustomerContact class="form-control" placeholder="Customer Contact"  %}
+                        </div>
+                        <div class="mb-3">
+                            <button class="btn btn-primary btn-md float-start">Create/Edit</button>
+                            <a href="/" class="btn btn-warning btn-md float-end">Back</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
    </div> 
 </body>
 </html>

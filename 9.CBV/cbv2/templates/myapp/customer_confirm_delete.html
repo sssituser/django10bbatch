@@ -16,12 +16,46 @@
 </head>
 <body>
    <div class="container mt-5 text-center">
-    <form action="" method="POST">
-            {%csrf_token%}
-            {{customer}}
-            <button class="btn btn-danger btn-md">Delete</button>
-            <a href="/" class="btn btn-warning btn-md">Back</a>
-    </form>
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card  animate__animated animate__backInDown">
+                <div class="card-header bg-danger text-center text-white">
+                    <p class="display-4">Do you want to Delete ?</p>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <p class="display-6">Customer ID : 
+                                <span class="h3">{{cust.CustomerId}}</span>
+                            </p>
+                        </li>
+                        <li class="list-group-item">
+                            <p class="display-6">Customer Name : 
+                                <span class="h3">{{cust.CustomerName}}</span>
+                            </p>
+                        </li>
+                        <li class="list-group-item">
+                            <p class="display-6">Customer Contact : 
+                                <span class="h3">{{cust.CustomerContact}}</span>
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                   <form action="" method="POST">
+                        {%csrf_token%}
+                        <button class="btn btn-danger btn-sm w-100">Yes</button>
+                        <a href="/" class="btn btn-warning btn-md w-100">No</a>
+                   </form>
+                </div>
+            </div>
+        </div>
+    </div>
+                       
+            
+
+          
+   
    </div> 
 </body>
 </html>
