@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Login</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <h1 style="text-align: center;">Login Here</h1>
+    <form action="" method="POST">
+        <div style="text-align: center;">
+            {%csrf_token%}
+        <a href="/register">Register Here</a>
+        {{form.as_p}}
+        <button>Login</button>
+        </div>
+    </form>
+</body>
+</html>
