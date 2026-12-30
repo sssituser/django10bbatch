@@ -1,0 +1,8 @@
+1. Create React Application
+2. Install all lib which are required for development
+    mdbootstrap/Bootstrap
+    axios
+    react-router-dom
+    @fortawesome/fontawesome-free(icons)
+    React-toastify
+3. React with Bootstrap()
